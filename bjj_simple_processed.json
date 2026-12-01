@@ -1,11 +1,56 @@
 [
   {
     "channel_name": "UNIDADE Academy",
+    "title": "Tuto triangle by Arnaud 🥋🔥",
+    "description": "Un classique de Jiu Jitsu !",
+    "tags": [],
+    "youtube_link": "https://www.youtube.com/watch?v=aL7g-zUoN2o",
+    "view_count": 363,
+    "language": "fr",
+    "classification": {
+      "submission": [
+        "Triangle"
+      ]
+    }
+  },
+  {
+    "channel_name": "UNIDADE Academy",
+    "title": "SINGLE LEG X PULL (GI/NOGI)",
+    "description": "Présentation d'un tirage de garde en SLX",
+    "tags": [],
+    "youtube_link": "https://www.youtube.com/watch?v=9gYWstWnEQs",
+    "view_count": 5,
+    "language": "fr",
+    "classification": {
+      "takedown": [
+        "Single Leg"
+      ]
+    }
+  },
+  {
+    "channel_name": "UNIDADE Academy",
+    "title": "Single Leg X Sweep (GI/NOGI)",
+    "description": "Renversement basic depuis la SLX",
+    "tags": [],
+    "youtube_link": "https://www.youtube.com/watch?v=8bI0GC-wCm4",
+    "view_count": 2,
+    "language": "fr",
+    "classification": {
+      "sweep": [
+        "Sweep"
+      ],
+      "takedown": [
+        "Single Leg"
+      ]
+    }
+  },
+  {
+    "channel_name": "UNIDADE Academy",
     "title": "Prise de dos depuis le Kimura Trap",
     "description": "Téléporte toi dans son dos avec le Kimura Trap !",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=lal0OFdTFZA",
-    "view_count": 1222,
+    "view_count": 1290,
     "language": "unknown",
     "classification": {
       "position": [
@@ -22,7 +67,7 @@
     "description": "Dans cette vidéo nous allons voir un passage de la demi garde grâce au Knee Cut.",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=BIZIdP-itx0",
-    "view_count": 70,
+    "view_count": 76,
     "language": "unknown",
     "classification": {
       "guard_type": [
@@ -40,7 +85,7 @@
     "description": "Aujourd'hui nous vous présentons une prise de dos depuis le DOGFIGHT",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=gN6Qj7JPRPA",
-    "view_count": 91,
+    "view_count": 92,
     "language": "unknown",
     "classification": {
       "position": [
@@ -74,7 +119,7 @@
     "description": "Dans cette vidéo, je vous montre comment accéder au Dogfight depuis la demi-garde et l'utiliser pour déséquilibrer et renverser votre adversaire.",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=PyWUr_MYbO4",
-    "view_count": 36,
+    "view_count": 38,
     "language": "unknown",
     "classification": {
       "guard_type": [
@@ -674,7 +719,7 @@
     "description": "Aujourd’hui, on vous emmène au cœur du club pour une petite compétition interne, entre élèves 👊\nIci, pas de pression, pas de stress comme dans une grande compétition… juste l’envie de se tester, de progresser et surtout de partager un bon moment ensemble.\nCes rencontres permettent à chacun de sortir de sa zone de confort, de prendre confiance et parfois même de découvrir des capacités qu’on ne soupçonnait pas 💥\nLe tout dans une ambiance conviviale, bienveillante, avec à la clé un petit trophée personnalisé pour marquer le coup 🏆\nQue vous soyez débutant ou confirmé, ce genre d’événement est une super étape pour évoluer… et peut-être vous donner envie d’aller encore plus loin !",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=nJTQ_PR9mNE",
-    "view_count": 707,
+    "view_count": 708,
     "language": "unknown",
     "classification": {}
   },
@@ -930,7 +975,7 @@
     "description": "🇫🇷 K-Guard → sweep à la cheville.\nPrincipe : déséquilibrer en attaquant la cheville avec la jambe.\n\nÉtapes :\n\nEntrer en K-Guard et contrôler la jambe.\nPlacer sa jambe contre la cheville adverse.\nTirer et pousser pour créer le déséquilibre.\nBasculer l’adversaire au sol.\n\nBut : renverser facilement en contrôlant la base.\n\n🇬🇧 K-Guard → ankle off-balance sweep \n\nConcept: off-balance by attacking the ankle with your leg.\n\nSteps:\n\nEnter K-Guard and control the leg.\nPlace your leg against opponent’s ankle.\nPush/pull to break balance.\nKnock them down and come on top.\n\nGoal: get a simple sweep by breaking the base.",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=iOGMjvl0x-o",
-    "view_count": 188,
+    "view_count": 199,
     "language": "unknown",
     "classification": {
       "guard_type": [
@@ -947,7 +992,7 @@
     "description": "🇫🇷 John Wayne Sweep (variante en dessous) –\n\nPrincipe : passer sous l’adversaire pour le renverser.\n\nÉtapes :\n\nDemi-garde sans contrôler le bras.\nRamener les genoux à la poitrine (se compacter).\nGlisser sous l’adversaire.\nCharger son poids et basculer.\n\nBut : renverser en passant en dessous.\n\n🇬🇧 John Wayne Sweep (under variation) – \n\nConcept: go underneath to sweep.\n\nSteps:\n\nHalf guard without arm control.\nBring knees to chest (compact).\nSlide under opponent.\nLoad their weight and roll.\n\nGoal: sweep from underneath.",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=F00bLenXlDQ",
-    "view_count": 110,
+    "view_count": 112,
     "language": "unknown",
     "classification": {
       "position": [
@@ -965,7 +1010,7 @@
     "description": "🇫🇷 John Wayne Sweep depuis la demi-garde \nPrincipe : déséquilibrer latéralement sans lâcher la demi-garde.\n\nÉtapes :\n\nContrôler le haut du corps (underhook ou bras).\nBloquer la jambe avec la demi-garde.\nFaire un mouvement de “balancier” avec les hanches.\nTirer/ pousser pour faire tomber sur le côté.\n\nBut : renverser et arriver au-dessus.\n\n🇬🇧 John Wayne Sweep from half guard \n\nConcept: off-balance sideways while keeping half guard.\n\nSteps:\n\nControl upper body (underhook or arm).\nTrap the leg with half guard.\nRock hips side to side.\nPull/push to tip them over.\n\nGoal: sweep and come on top.",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=jXgdbo2yito",
-    "view_count": 124,
+    "view_count": 125,
     "language": "unknown",
     "classification": {
       "sweep": [
@@ -1071,7 +1116,7 @@
     "description": "Vidéo de présentation de la chaîne.\n\nAbonne toi pour plus de contenu !",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=X93tH4mLpEg",
-    "view_count": 440,
+    "view_count": 441,
     "language": "unknown",
     "classification": {}
   },
