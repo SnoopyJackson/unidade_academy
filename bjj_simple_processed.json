@@ -1,11 +1,25 @@
 [
   {
     "channel_name": "UNIDADE Academy",
+    "title": "Une clé de cheville qui a mal tourné",
+    "description": "Notre premier tuto qui a mal tourné...",
+    "tags": [],
+    "youtube_link": "https://www.youtube.com/watch?v=LSPBrTF2X6Q",
+    "view_count": 1836,
+    "language": "unknown",
+    "classification": {
+      "submission": [
+        "Ankle Lock"
+      ]
+    }
+  },
+  {
+    "channel_name": "UNIDADE Academy",
     "title": "Tuto triangle by Arnaud 🥋🔥",
     "description": "Un classique de Jiu Jitsu !",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=aL7g-zUoN2o",
-    "view_count": 363,
+    "view_count": 6989,
     "language": "fr",
     "classification": {
       "submission": [
@@ -19,7 +33,7 @@
     "description": "Présentation d'un tirage de garde en SLX",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=9gYWstWnEQs",
-    "view_count": 5,
+    "view_count": 28,
     "language": "fr",
     "classification": {
       "takedown": [
@@ -33,7 +47,7 @@
     "description": "Renversement basic depuis la SLX",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=8bI0GC-wCm4",
-    "view_count": 2,
+    "view_count": 11,
     "language": "fr",
     "classification": {
       "sweep": [
@@ -50,7 +64,7 @@
     "description": "Téléporte toi dans son dos avec le Kimura Trap !",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=lal0OFdTFZA",
-    "view_count": 1290,
+    "view_count": 1352,
     "language": "unknown",
     "classification": {
       "position": [
@@ -67,7 +81,7 @@
     "description": "Dans cette vidéo nous allons voir un passage de la demi garde grâce au Knee Cut.",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=BIZIdP-itx0",
-    "view_count": 76,
+    "view_count": 78,
     "language": "unknown",
     "classification": {
       "guard_type": [
@@ -85,7 +99,7 @@
     "description": "Aujourd'hui nous vous présentons une prise de dos depuis le DOGFIGHT",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=gN6Qj7JPRPA",
-    "view_count": 92,
+    "view_count": 93,
     "language": "unknown",
     "classification": {
       "position": [
@@ -102,7 +116,7 @@
     "description": "Tutoriel JJB sur la position du Dogfight : principes clés, contrôle et options depuis la demi-garde.",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=ZHqJPGtjJ_Y",
-    "view_count": 99,
+    "view_count": 100,
     "language": "unknown",
     "classification": {
       "guard_type": [
@@ -119,7 +133,7 @@
     "description": "Dans cette vidéo, je vous montre comment accéder au Dogfight depuis la demi-garde et l'utiliser pour déséquilibrer et renverser votre adversaire.",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=PyWUr_MYbO4",
-    "view_count": 38,
+    "view_count": 39,
     "language": "unknown",
     "classification": {
       "guard_type": [
@@ -202,7 +216,7 @@
     "description": "",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=533U9Eu3HFk",
-    "view_count": 33,
+    "view_count": 39,
     "language": "unknown",
     "classification": {
       "guard_type": [
@@ -219,7 +233,7 @@
     "description": "Une clé de bras depuis la turtle a essayer lors de ta prochaine séance !",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=3fsx0VKh_1o",
-    "view_count": 43,
+    "view_count": 47,
     "language": "unknown",
     "classification": {
       "position": [
@@ -236,7 +250,7 @@
     "description": "🥋 Scissor Sweep depuis la garde fermée. Une technique simple et efficace à ajouter à votre jeu.\n\n#bjj #jiujitsu",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=Bh_gD-Co-XY",
-    "view_count": 1367,
+    "view_count": 1374,
     "language": "unknown",
     "classification": {
       "guard_type": [
@@ -253,7 +267,7 @@
     "description": "",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=NyG7N7FEO_Y",
-    "view_count": 1457,
+    "view_count": 1462,
     "language": "unknown",
     "classification": {}
   },
@@ -329,7 +343,7 @@
     "description": "",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=N-czxW00B3I",
-    "view_count": 122,
+    "view_count": 124,
     "language": "unknown",
     "classification": {
       "position": [
@@ -826,7 +840,7 @@
     "description": "🇫🇷 Lasso Guard → Biceps Slicer \nPrincipe : comprimer le biceps avec le tibia.\nÉtapes :\nDepuis la lasso guard, garder le bras piégé.\nSortir la jambe du lasso en gardant le contrôle.\nPlacer le tibia dans le pli du coude.\nRefermer les jambes et tirer le bras.\nBut : provoquer la soumission par compression du biceps.\n🇬🇧 Lasso Guard → Biceps Slicer\nConcept: compress the biceps with the shin.\nSteps:\nFrom lasso guard, keep the arm trapped.\nRemove lasso leg while controlling arm.\nPlace shin in elbow crease.\nClose legs and pull the arm.\nGoal: get the tap by biceps compression.",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=qU6Lwv6KJfM",
-    "view_count": 62,
+    "view_count": 63,
     "language": "unknown",
     "classification": {
       "guard_type": [
@@ -975,7 +989,7 @@
     "description": "🇫🇷 K-Guard → sweep à la cheville.\nPrincipe : déséquilibrer en attaquant la cheville avec la jambe.\n\nÉtapes :\n\nEntrer en K-Guard et contrôler la jambe.\nPlacer sa jambe contre la cheville adverse.\nTirer et pousser pour créer le déséquilibre.\nBasculer l’adversaire au sol.\n\nBut : renverser facilement en contrôlant la base.\n\n🇬🇧 K-Guard → ankle off-balance sweep \n\nConcept: off-balance by attacking the ankle with your leg.\n\nSteps:\n\nEnter K-Guard and control the leg.\nPlace your leg against opponent’s ankle.\nPush/pull to break balance.\nKnock them down and come on top.\n\nGoal: get a simple sweep by breaking the base.",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=iOGMjvl0x-o",
-    "view_count": 199,
+    "view_count": 208,
     "language": "unknown",
     "classification": {
       "guard_type": [
@@ -1116,7 +1130,7 @@
     "description": "Vidéo de présentation de la chaîne.\n\nAbonne toi pour plus de contenu !",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=X93tH4mLpEg",
-    "view_count": 441,
+    "view_count": 447,
     "language": "unknown",
     "classification": {}
   },
