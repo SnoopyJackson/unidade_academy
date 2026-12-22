@@ -1,11 +1,26 @@
 [
   {
     "channel_name": "UNIDADE Academy",
+    "title": "🤼 ♂️ Cage control → Single leg → Takedown 💥",
+    "description": "",
+    "tags": [],
+    "youtube_link": "https://www.youtube.com/watch?v=OQHuihglqOo",
+    "view_count": 74,
+    "language": "fr",
+    "classification": {
+      "takedown": [
+        "Takedown",
+        "Single Leg"
+      ]
+    }
+  },
+  {
+    "channel_name": "UNIDADE Academy",
     "title": "Un classique du JJB",
     "description": "",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=DUadKDeeJgg",
-    "view_count": 4387,
+    "view_count": 4566,
     "language": "unknown",
     "classification": {}
   },
@@ -15,7 +30,7 @@
     "description": "Une sortie de la position montée qui peut également se transférer au MMA",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=MRnY9ZLFtWs",
-    "view_count": 122,
+    "view_count": 123,
     "language": "unknown",
     "classification": {
       "position": [
@@ -32,7 +47,7 @@
     "description": "Transition du side control vers la mount",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=AymRlMkFqFM",
-    "view_count": 134,
+    "view_count": 136,
     "language": "unknown",
     "classification": {
       "position": [
@@ -65,7 +80,7 @@
     "description": "Une autre option pour soumettre son adversaire depuis le dos !",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=ejSnuxbJWlU",
-    "view_count": 2547,
+    "view_count": 2552,
     "language": "unknown",
     "classification": {}
   },
@@ -89,7 +104,7 @@
     "description": "Un classique de Jiu Jitsu !",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=aL7g-zUoN2o",
-    "view_count": 10918,
+    "view_count": 10919,
     "language": "unknown",
     "classification": {
       "submission": [
@@ -134,7 +149,7 @@
     "description": "Téléporte toi dans son dos avec le Kimura Trap !",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=lal0OFdTFZA",
-    "view_count": 1436,
+    "view_count": 1437,
     "language": "unknown",
     "classification": {
       "position": [
@@ -221,7 +236,7 @@
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=McviEKuzXX0",
     "view_count": 45,
-    "language": "fr",
+    "language": "unknown",
     "classification": {
       "guard_type": [
         "🔒 Closed Guard"
@@ -238,7 +253,7 @@
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=FljSInDALwg",
     "view_count": 116,
-    "language": "fr",
+    "language": "unknown",
     "classification": {
       "guard_type": [
         "🔒 Closed Guard"
@@ -303,7 +318,7 @@
     "description": "Une clé de bras depuis la turtle a essayer lors de ta prochaine séance !",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=3fsx0VKh_1o",
-    "view_count": 79,
+    "view_count": 82,
     "language": "unknown",
     "classification": {
       "position": [
@@ -1059,7 +1074,7 @@
     "description": "🇫🇷 K-Guard → sweep à la cheville.\nPrincipe : déséquilibrer en attaquant la cheville avec la jambe.\n\nÉtapes :\n\nEntrer en K-Guard et contrôler la jambe.\nPlacer sa jambe contre la cheville adverse.\nTirer et pousser pour créer le déséquilibre.\nBasculer l’adversaire au sol.\n\nBut : renverser facilement en contrôlant la base.\n\n🇬🇧 K-Guard → ankle off-balance sweep \n\nConcept: off-balance by attacking the ankle with your leg.\n\nSteps:\n\nEnter K-Guard and control the leg.\nPlace your leg against opponent’s ankle.\nPush/pull to break balance.\nKnock them down and come on top.\n\nGoal: get a simple sweep by breaking the base.",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=iOGMjvl0x-o",
-    "view_count": 280,
+    "view_count": 282,
     "language": "unknown",
     "classification": {
       "guard_type": [
@@ -1185,7 +1200,7 @@
     "description": "🇫🇷 Lotus Flower Sweep \n\nRenversement depuis la garde en cassant la posture.\n\nÉtapes :\n\nTirer l’adversaire vers l’avant.\n\nContrôler un ou deux bras.\n\nMonter les jambes haut.\n\nBasculer avec les hanches pour renverser.\n\nBut : passer au-dessus en position dominante.\n\n🇬🇧 Lotus Flower Sweep \n\nA guard sweep based on breaking posture.\n\nSteps:\n\nPull opponent forward.\n\nControl one or both arms.\n\nClimb legs high.\n\nUse hips to off-balance and sweep.\n\nGoal: get on top in a dominant position.",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=kvxhICORKnc",
-    "view_count": 132,
+    "view_count": 133,
     "language": "unknown",
     "classification": {
       "sweep": [
@@ -1200,7 +1215,7 @@
     "description": "Vidéo de présentation de la chaîne.\n\nAbonne toi pour plus de contenu !",
     "tags": [],
     "youtube_link": "https://www.youtube.com/watch?v=X93tH4mLpEg",
-    "view_count": 467,
+    "view_count": 468,
     "language": "unknown",
     "classification": {}
   },
